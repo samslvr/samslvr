@@ -6,10 +6,10 @@ I am a Data Analyst and love working with computers and IT in my spare time. [Li
 
 ## Personal coding projects
 
-### Push-Up Log
+### Garmin Push Up Tracker
 *Wearable app · Garmin* · 🟢 Live on the Connect IQ Store
 
-<img src="assets/pushup-log.svg" alt="Mock of the Push-Up Log watch app on a button watch and a touchscreen watch showing today's total and sets, plus a 14-day bar chart" width="100%">
+<img src="assets/pushup-log.svg" alt="Mock of the Garmin Push Up Tracker watch app on a button watch and a touchscreen watch showing today's total and sets, plus a 14-day bar chart" width="100%">
 
 About the simplest push-up tracker there is: one button press logs a set. It shows today's total, 7/14/30-day charts and year and lifetime totals. It works across Garmin fenix, epix, Forerunner, Venu and vivoactive watches, with controls adapted to button and touch models.
 
