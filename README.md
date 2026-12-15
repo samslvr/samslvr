@@ -30,17 +30,6 @@ A self-hosted personal finance dashboard for the whole picture in one private pl
 
 ---
 
-### TradeyBot
-*AI agent · Investing*
-
-<img src="assets/tradeybot.svg" alt="Mock of the TradeyBot dashboard showing a morning plan with proposed orders awaiting approval" width="100%">
-
-An AI investing assistant built on Claude Code for long-term, fundamentals-driven investing. It screens and scores stocks against a written investment rulebook (Buffett, Graham, Fisher, Lynch), sends a morning brief and proposes trades. Nothing is placed until I approve it in a small local dashboard, and every order is re-checked against price and hard limits first.
-
-`Claude Code` `MCP` `Python` `Human-in-the-loop`
-
----
-
 ### iPod Rescue
 *Desktop utility · Windows* · 🟢 Working
 
