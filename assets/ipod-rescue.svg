@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="'Segoe UI', Inter, system-ui, sans-serif">
+  <style>
+    .t{fill:#1f2328}.m{fill:#636c76}.xs{font-size:13px}.s{font-size:15px}.b{font-weight:600}
+    .mono{font-family:'JetBrains Mono',Consolas,monospace}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dbeafe"/><stop offset="1" stop-color="#ede9fe"/></linearGradient>
+    <linearGradient id="ipod" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8f9fb"/><stop offset="1" stop-color="#d9dde3"/></linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+
+  <!-- iPod illustration -->
+  <g transform="translate(70 150)">
+    <rect width="230" height="380" rx="30" fill="url(#ipod)" stroke="#b8bec8" stroke-width="2"/>
+    <rect x="24" y="26" width="182" height="136" rx="8" fill="#1f2937"/>
+    <rect x="32" y="34" width="166" height="20" fill="#3b82f6"/>
+    <text x="40" y="49" font-size="12" fill="#fff" class="b">Now Copying</text>
+    <text x="40" y="84" font-size="13" fill="#e5e7eb">Sample Artist</text>
+    <text x="40" y="104" font-size="12" fill="#9ca3af">Track Title</text>
+    <rect x="40" y="130" width="150" height="6" rx="3" fill="#374151"/><rect x="40" y="130" width="94" height="6" rx="3" fill="#60a5fa"/>
+    <circle cx="115" cy="270" r="78" fill="#fff" stroke="#c9ced6" stroke-width="2"/>
+    <circle cx="115" cy="270" r="28" fill="url(#ipod)" stroke="#c9ced6" stroke-width="2"/>
+    <text x="115" y="216" text-anchor="middle" font-size="12" class="m b">MENU</text>
+    <text x="115" y="334" text-anchor="middle" font-size="14" class="m">▶❚❚</text>
+    <text x="57" y="275" text-anchor="middle" font-size="14" class="m">◀◀</text>
+    <text x="173" y="275" text-anchor="middle" font-size="14" class="m">▶▶</text>
+  </g>
+  <path d="M320 340 C350 340 360 340 380 340" stroke="#6366f1" stroke-width="3" stroke-dasharray="6 6" fill="none"/>
+  <path d="M376 332 L388 340 L376 348" fill="#6366f1"/>
+
+  <!-- Wizard window -->
+  <g transform="translate(400 80)">
+    <rect width="760" height="590" rx="10" fill="#fff" stroke="#c9ced6"/>
+    <rect width="760" height="40" rx="10" fill="#f3f4f6"/><rect y="30" width="760" height="10" fill="#f3f4f6"/>
+    <text x="18" y="26" class="s t">iPod Rescue</text>
+    <text x="700" y="26" class="m">─</text><text x="730" y="26" class="m">✕</text>
+
+    <!-- steps -->
+    <rect y="40" width="200" height="550" fill="#f8fafc"/>
+    <g class="s">
+      <circle cx="34" cy="90" r="13" fill="#22c55e"/><text x="34" y="95" text-anchor="middle" class="xs b" fill="#fff">✓</text>
+      <text x="58" y="95" class="m">Choose your iPod</text>
+      <circle cx="34" cy="140" r="13" fill="#22c55e"/><text x="34" y="145" text-anchor="middle" class="xs b" fill="#fff">✓</text>
+      <text x="58" y="145" class="m">Settings</text>
+      <circle cx="34" cy="190" r="13" fill="#22c55e"/><text x="34" y="195" text-anchor="middle" class="xs b" fill="#fff">✓</text>
+      <text x="58" y="195" class="m">Where to save</text>
+      <rect x="8" y="218" width="184" height="44" rx="8" fill="#e0e7ff"/>
+      <circle cx="34" cy="240" r="13" fill="#4f46e5"/><text x="34" y="245" text-anchor="middle" class="xs b" fill="#fff">4</text>
+      <text x="58" y="245" class="t b">Review and copy</text>
+    </g>
+
+    <!-- main -->
+    <text x="232" y="92" class="t b" font-size="22">Step 4 · Review and copy</text>
+    <text x="232" y="120" class="m s">Reading only. Nothing on the iPod is changed.</text>
+
+    <text x="232" y="170" class="t s b">Copying 2,481 of 4,012 songs</text>
+    <text x="728" y="170" text-anchor="end" class="t s b mono">62%</text>
+    <rect x="232" y="184" width="496" height="14" rx="7" fill="#e5e7eb"/>
+    <rect x="232" y="184" width="308" height="14" rx="7" fill="#4f46e5"/>
+    <text x="232" y="222" class="m xs">Now: Sample Artist — Track Title.mp3 · about 6 min left</text>
+
+    <rect x="232" y="246" width="496" height="226" rx="8" fill="#f8fafc" stroke="#e5e7eb"/>
+    <g class="xs mono">
+      <text x="252" y="276" class="t">📁 Plex Music</text>
+      <text x="276" y="300" class="m">📁 Sample Artist</text>
+      <text x="300" y="324" class="m">📁 Example Album</text>
+      <text x="324" y="348" class="m">01 - First Track.mp3</text>
+      <text x="324" y="370" class="m">02 - Second Track.mp3</text>
+      <text x="252" y="402" class="t">📁 Extras</text>
+      <text x="276" y="426" class="m">📁 Playlists   (24 .m3u8)</text>
+      <text x="300" y="450" class="m">library.csv   (plays, ratings)</text>
+    </g>
+
+    <rect x="232" y="500" width="110" height="38" rx="6" fill="#fff" stroke="#c9ced6"/>
+    <text x="287" y="524" text-anchor="middle" class="s t">Stop</text>
+    <rect x="356" y="500" width="140" height="38" rx="6" fill="#fff" stroke="#c9ced6"/>
+    <text x="426" y="524" text-anchor="middle" class="s t">Open folder</text>
+    <rect x="598" y="500" width="130" height="38" rx="6" fill="#4f46e5"/>
+    <text x="663" y="524" text-anchor="middle" class="s b" fill="#fff">Eject iPod</text>
+  </g>
+</svg>

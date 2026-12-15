@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+  <style>
+    .t{fill:#1c1f26}.m{fill:#6b7280}.xs{font-size:13px}.s{font-size:15px}.b{font-weight:600}
+    .mono{font-family:'JetBrains Mono',Consolas,monospace}
+  </style>
+  <rect width="1200" height="750" fill="#f4f5f7"/>
+  <rect width="1200" height="44" fill="#e6e8ec"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+  <rect x="420" y="12" width="360" height="22" rx="6" fill="#fff"/>
+  <text x="600" y="28" text-anchor="middle" class="m xs mono">budget.home.lan</text>
+
+  <!-- top nav -->
+  <rect y="44" width="1200" height="60" fill="#fff"/>
+  <line x1="0" y1="104" x2="1200" y2="104" stroke="#e5e7eb"/>
+  <text x="40" y="81" class="t b" font-size="19">Budget</text>
+  <g class="s">
+    <text x="160" y="80" fill="#4f46e5" class="b">Account Balances</text>
+    <rect x="160" y="100" width="134" height="4" fill="#4f46e5"/>
+    <text x="324" y="80" class="m">Stock Options</text>
+    <text x="460" y="80" class="m">Budgeting &amp; Transactions</text>
+    <text x="680" y="80" class="m">Links &amp; Subscriptions</text>
+  </g>
+  <text x="1160" y="80" text-anchor="end" class="m xs">Log out</text>
+
+  <!-- KPIs -->
+  <g>
+    <rect x="40" y="128" width="265" height="96" rx="12" fill="#fff" stroke="#e5e7eb"/>
+    <text x="60" y="158" class="m xs">Net worth</text>
+    <text x="60" y="198" class="t b mono" font-size="28">$124,800</text>
+    <text x="285" y="198" text-anchor="end" class="xs" fill="#16a34a">▲ 2.1%</text>
+    <rect x="325" y="128" width="265" height="96" rx="12" fill="#fff" stroke="#e5e7eb"/>
+    <text x="345" y="158" class="m xs">Cash</text>
+    <text x="345" y="198" class="t b mono" font-size="28">$18,240</text>
+    <rect x="610" y="128" width="265" height="96" rx="12" fill="#fff" stroke="#e5e7eb"/>
+    <text x="630" y="158" class="m xs">Investments</text>
+    <text x="630" y="198" class="t b mono" font-size="28">$96,300</text>
+    <rect x="895" y="128" width="265" height="96" rx="12" fill="#fff" stroke="#e5e7eb"/>
+    <text x="915" y="158" class="m xs">Credit</text>
+    <text x="915" y="198" class="b mono" font-size="28" fill="#dc2626">−$2,140</text>
+  </g>
+
+  <!-- Net worth chart -->
+  <rect x="40" y="248" width="700" height="462" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="64" y="286" class="t b" font-size="18">Net worth over time</text>
+  <g class="xs">
+    <rect x="452" y="268" width="44" height="26" rx="6" fill="#f3f4f6"/><text x="474" y="286" text-anchor="middle" class="m">1W</text>
+    <rect x="502" y="268" width="44" height="26" rx="6" fill="#4f46e5"/><text x="524" y="286" text-anchor="middle" fill="#fff">1M</text>
+    <rect x="552" y="268" width="44" height="26" rx="6" fill="#f3f4f6"/><text x="574" y="286" text-anchor="middle" class="m">6M</text>
+    <rect x="602" y="268" width="44" height="26" rx="6" fill="#f3f4f6"/><text x="624" y="286" text-anchor="middle" class="m">1Y</text>
+    <rect x="652" y="268" width="64" height="26" rx="6" fill="#f3f4f6"/><text x="684" y="286" text-anchor="middle" class="m">All</text>
+  </g>
+  <g stroke="#f0f1f3">
+    <line x1="64" y1="340" x2="716" y2="340"/><line x1="64" y1="420" x2="716" y2="420"/>
+    <line x1="64" y1="500" x2="716" y2="500"/><line x1="64" y1="580" x2="716" y2="580"/><line x1="64" y1="660" x2="716" y2="660"/>
+  </g>
+  <!-- stacked areas -->
+  <path d="M64 660 L64 560 C140 556 200 548 260 552 S380 530 440 520 S580 498 716 486 L716 660 Z" fill="#c7d2fe"/>
+  <path d="M64 560 C140 556 200 548 260 552 S380 530 440 520 S580 498 716 486 L716 430 C600 444 540 448 440 466 S320 480 260 490 S140 500 64 506 Z" fill="#a5b4fc"/>
+  <path d="M64 506 C140 500 200 494 260 490 S380 474 440 466 S580 444 716 430" fill="none" stroke="#4f46e5" stroke-width="3"/>
+  <circle cx="716" cy="430" r="5" fill="#4f46e5"/>
+  <g class="m xs">
+    <text x="64" y="690">Feb 2</text><text x="380" y="690" text-anchor="middle">Feb 16</text><text x="716" y="690" text-anchor="end">Mar 2</text>
+  </g>
+  <g class="xs">
+    <rect x="64" y="310" width="10" height="10" rx="2" fill="#a5b4fc"/><text x="80" y="319" class="m">Investment</text>
+    <rect x="170" y="310" width="10" height="10" rx="2" fill="#c7d2fe"/><text x="186" y="319" class="m">Checking &amp; Savings</text>
+  </g>
+
+  <!-- Spending by category -->
+  <rect x="764" y="248" width="396" height="462" rx="12" fill="#fff" stroke="#e5e7eb"/>
+  <text x="788" y="286" class="t b" font-size="18">Spending · this month</text>
+  <g class="s">
+    <text x="788" y="334" class="t">Housing</text><text x="1136" y="334" text-anchor="end" class="t mono">$1,850</text>
+    <rect x="788" y="344" width="348" height="10" rx="5" fill="#eef0f3"/><rect x="788" y="344" width="300" height="10" rx="5" fill="#4f46e5"/>
+    <text x="788" y="392" class="t">Groceries</text><text x="1136" y="392" text-anchor="end" class="t mono">$612</text>
+    <rect x="788" y="402" width="348" height="10" rx="5" fill="#eef0f3"/><rect x="788" y="402" width="120" height="10" rx="5" fill="#6366f1"/>
+    <text x="788" y="450" class="t">Dining</text><text x="1136" y="450" text-anchor="end" class="t mono">$284</text>
+    <rect x="788" y="460" width="348" height="10" rx="5" fill="#eef0f3"/><rect x="788" y="460" width="62" height="10" rx="5" fill="#818cf8"/>
+    <text x="788" y="508" class="t">Transport</text><text x="1136" y="508" text-anchor="end" class="t mono">$198</text>
+    <rect x="788" y="518" width="348" height="10" rx="5" fill="#eef0f3"/><rect x="788" y="518" width="44" height="10" rx="5" fill="#a5b4fc"/>
+    <text x="788" y="566" class="t">Subscriptions</text><text x="1136" y="566" text-anchor="end" class="t mono">$76</text>
+    <rect x="788" y="576" width="348" height="10" rx="5" fill="#eef0f3"/><rect x="788" y="576" width="20" height="10" rx="5" fill="#c7d2fe"/>
+  </g>
+  <line x1="788" y1="620" x2="1136" y2="620" stroke="#eef0f3"/>
+  <text x="788" y="656" class="m xs">Imported: 3 statements · 0 duplicates</text>
+  <text x="788" y="680" class="m xs">Sample data</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+  <style>
+    .t{fill:#e7e9ee}.m{fill:#8b91a0}.s{font-size:15px}.xs{font-size:13px}.b{font-weight:600}
+    .mono{font-family:'JetBrains Mono',Consolas,monospace}
+  </style>
+  <rect width="1200" height="750" fill="#0e1116"/>
+  <!-- window bar -->
+  <rect width="1200" height="44" fill="#151922"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+  <rect x="420" y="12" width="360" height="22" rx="6" fill="#0e1116"/>
+  <text x="600" y="28" text-anchor="middle" class="m xs mono">localhost:8765</text>
+
+  <!-- header -->
+  <text x="40" y="96" class="t b" font-size="26">TradeyBot</text>
+  <text x="196" y="96" class="m s">Morning plan · Tue, Mar 4 (sample)</text>
+  <rect x="938" y="72" width="222" height="34" rx="17" fill="#13261f" stroke="#1f6f4a"/>
+  <circle cx="960" cy="89" r="5" fill="#34d399"/>
+  <text x="974" y="94" class="xs" fill="#86efac">Brief sent 6:30 · Exec 7:45</text>
+
+  <!-- KPI tiles -->
+  <g>
+    <rect x="40" y="128" width="262" height="104" rx="12" fill="#151922" stroke="#232938"/>
+    <text x="60" y="160" class="m xs">Portfolio value</text>
+    <text x="60" y="204" class="t b mono" font-size="30">$48,250</text>
+    <rect x="320" y="128" width="262" height="104" rx="12" fill="#151922" stroke="#232938"/>
+    <text x="340" y="160" class="m xs">Cash available</text>
+    <text x="340" y="204" class="t b mono" font-size="30">$6,120</text>
+    <rect x="600" y="128" width="262" height="104" rx="12" fill="#151922" stroke="#232938"/>
+    <text x="620" y="160" class="m xs">Positions</text>
+    <text x="620" y="204" class="t b mono" font-size="30">14</text>
+    <rect x="880" y="128" width="280" height="104" rx="12" fill="#151922" stroke="#232938"/>
+    <text x="900" y="160" class="m xs">Rulebook</text>
+    <text x="900" y="200" class="t b" font-size="22">v3 · 12 hard limits</text>
+  </g>
+
+  <!-- Proposed orders -->
+  <rect x="40" y="256" width="760" height="454" rx="12" fill="#151922" stroke="#232938"/>
+  <text x="64" y="294" class="t b" font-size="18">Proposed orders</text>
+  <text x="776" y="294" text-anchor="end" class="m xs">Awaiting approval</text>
+  <g class="m xs">
+    <text x="104" y="336">Ticker</text><text x="230" y="336">Action</text><text x="350" y="336">Qty</text>
+    <text x="440" y="336">Limit</text><text x="560" y="336">Score</text><text x="660" y="336">Rule</text>
+  </g>
+  <line x1="64" y1="350" x2="776" y2="350" stroke="#232938"/>
+  <g class="s">
+    <!-- row 1 -->
+    <rect x="64" y="366" width="20" height="20" rx="5" fill="#2dd4bf"/><path d="M68 376l4 4 8-8" stroke="#0e1116" stroke-width="2.5" fill="none"/>
+    <text x="104" y="382" class="t b mono">ACME</text><text x="230" y="382" fill="#4ade80">BUY</text><text x="350" y="382" class="t mono">12</text>
+    <text x="440" y="382" class="t mono">$84.20</text>
+    <rect x="560" y="370" width="70" height="8" rx="4" fill="#232938"/><rect x="560" y="370" width="60" height="8" rx="4" fill="#2dd4bf"/>
+    <text x="660" y="382" class="m xs">Moat + margin</text>
+    <!-- row 2 -->
+    <rect x="64" y="414" width="20" height="20" rx="5" fill="#2dd4bf"/><path d="M68 424l4 4 8-8" stroke="#0e1116" stroke-width="2.5" fill="none"/>
+    <text x="104" y="430" class="t b mono">NRTH</text><text x="230" y="430" fill="#4ade80">BUY</text><text x="350" y="430" class="t mono">8</text>
+    <text x="440" y="430" class="t mono">$131.05</text>
+    <rect x="560" y="418" width="70" height="8" rx="4" fill="#232938"/><rect x="560" y="418" width="54" height="8" rx="4" fill="#2dd4bf"/>
+    <text x="660" y="430" class="m xs">Low debt</text>
+    <!-- row 3 -->
+    <rect x="64" y="462" width="20" height="20" rx="5" fill="none" stroke="#3a4152" stroke-width="2"/>
+    <text x="104" y="478" class="t b mono">OAKS</text><text x="230" y="478" fill="#f87171">TRIM</text><text x="350" y="478" class="t mono">5</text>
+    <text x="440" y="478" class="t mono">$62.80</text>
+    <rect x="560" y="466" width="70" height="8" rx="4" fill="#232938"/><rect x="560" y="466" width="28" height="8" rx="4" fill="#f59e0b"/>
+    <text x="660" y="478" class="m xs">Position &gt; 8%</text>
+    <!-- row 4 -->
+    <rect x="64" y="510" width="20" height="20" rx="5" fill="none" stroke="#3a4152" stroke-width="2"/>
+    <text x="104" y="526" class="t b mono">BLUE</text><text x="230" y="526" class="m">HOLD</text><text x="350" y="526" class="m mono">—</text>
+    <text x="440" y="526" class="m mono">—</text>
+    <rect x="560" y="514" width="70" height="8" rx="4" fill="#232938"/><rect x="560" y="514" width="44" height="8" rx="4" fill="#2dd4bf"/>
+    <text x="660" y="526" class="m xs">Fair value</text>
+  </g>
+  <line x1="64" y1="560" x2="776" y2="560" stroke="#232938"/>
+  <rect x="64" y="590" width="180" height="46" rx="10" fill="#0e1116" stroke="#3a4152"/>
+  <text x="84" y="619" class="m s mono">PIN  • • • •</text>
+  <rect x="262" y="590" width="200" height="46" rx="10" fill="#2dd4bf"/>
+  <text x="362" y="619" text-anchor="middle" class="b s" fill="#0e1116">Approve selected</text>
+  <text x="64" y="680" class="m xs">Approved orders re-check price (±2%) and hard limits before placing.</text>
+
+  <!-- Brief -->
+  <rect x="824" y="256" width="336" height="454" rx="12" fill="#151922" stroke="#232938"/>
+  <text x="848" y="294" class="t b" font-size="18">Morning brief</text>
+  <g class="s">
+    <text x="848" y="336" class="m xs">MARKET</text>
+    <text x="848" y="360" class="t">Quiet open expected.</text>
+    <text x="848" y="382" class="t">No earnings on watchlist.</text>
+    <text x="848" y="424" class="m xs">WATCHLIST</text>
+    <text x="848" y="448" class="t">ACME near buy zone</text>
+    <text x="848" y="470" class="t">NRTH passed 9/10 checks</text>
+    <text x="848" y="512" class="m xs">LESSON OF THE DAY</text>
+    <text x="848" y="536" class="t">"Price is what you pay;</text>
+    <text x="848" y="558" class="t">value is what you get."</text>
+  </g>
+  <rect x="848" y="600" width="288" height="1" fill="#232938"/>
+  <text x="848" y="636" class="m xs">Never trades without approval.</text>
+  <text x="848" y="660" class="m xs">Sample data · not financial advice.</text>
+</svg>
